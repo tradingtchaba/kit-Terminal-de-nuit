@@ -1,0 +1,6 @@
+config.json
+journal/*
+!journal/README.md
+terminal.html
+outils/gros_traders.json
+__pycache__/

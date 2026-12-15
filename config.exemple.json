@@ -1,0 +1,14 @@
+{
+ "titre": "Le terminal de nuit",
+ "equipes": ["pumpfun", "robinhood", "fomo", "hyperliquid"],
+ "risque_par_trade_pct": 0.5,
+ "regles": {
+  "reserve_min": 40000,
+  "volume_1h_min": 10000,
+  "ventes_sur_achats_max": 1.5,
+  "hausse_1h_max": 40,
+  "hausse_6h_max": 150,
+  "traders_1h_min": 30,
+  "age_min_h": 6
+ }
+}
